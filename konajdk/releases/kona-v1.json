@@ -1,9 +1,47 @@
 {
   "8": [
     {
+      "version": "8.0.27",
+      "jdkVersion": "8u502",
+      "latest": true,
+      "baseUrl": "https://github.com/Tencent/TencentKona-8/releases/download/8.0.27-GA/",
+      "files": [
+        {
+          "os": "linux",
+          "arch": "aarch64",
+          "filename": "TencentKona8.0.27.b1_jdk_linux-aarch64_8u502.tar.gz",
+          "checksum": "881a945775f29a1c3bb242bb0340f7d40a298f3e38fed1c389cd88738c9cab27"
+        },
+        {
+          "os": "linux",
+          "arch": "x86_64",
+          "filename": "TencentKona8.0.27.b1_jdk_linux-x86_64_8u502.tar.gz",
+          "checksum": "1114cbd60a95c3521d0bab44153ce5b579bbf94e7ca01f4d8a50f5ec7bcb0268"
+        },
+        {
+          "os": "macos",
+          "arch": "aarch64",
+          "filename": "TencentKona8.0.27.b1_jdk_macosx-aarch64_8u502_notarized.tar.gz",
+          "checksum": "39e24ce35ebb7a3acbec6b10857597a3b85b8fd2b5a3723e8e4e867231d153da"
+        },
+        {
+          "os": "macos",
+          "arch": "x86_64",
+          "filename": "TencentKona8.0.27.b1_jdk_macosx-x86_64_8u502_notarized.tar.gz",
+          "checksum": "d4c433a418e85cfa85b309f98e95b291efd2655359d263d93e7ed80b9900fe0d"
+        },
+        {
+          "os": "windows",
+          "arch": "x86_64",
+          "filename": "TencentKona8.0.27.b1_jdk_windows-x86_64_8u502_signed.zip",
+          "checksum": "7cfc41f289da830e2db712cce7682af26bf1626eaf8afdb9b784f1f041466273"
+        }
+      ]
+    },
+    {
       "version": "8.0.26",
       "jdkVersion": "8u492",
-      "latest": true,
+      "latest": false,
       "baseUrl": "https://github.com/Tencent/TencentKona-8/releases/download/8.0.26-GA/",
       "files": [
         {
@@ -307,9 +345,47 @@
   ],
   "11": [
     {
+      "version": "11.0.32",
+      "jdkVersion": "11.0.32",
+      "latest": true,
+      "baseUrl": "https://github.com/Tencent/TencentKona-11/releases/download/kona11.0.32/",
+      "files": [
+        {
+          "os": "linux",
+          "arch": "aarch64",
+          "filename": "TencentKona-11.0.32.b1-jdk_linux-aarch64.tar.gz",
+          "checksum": "b5f54768b553f9c77b30ada044a737a4aed89f71648962568f63b6474a04baf3"
+        },
+        {
+          "os": "linux",
+          "arch": "x86_64",
+          "filename": "TencentKona-11.0.32.b1-jdk_linux-x86_64.tar.gz",
+          "checksum": "ebf18397c06a5c36bc6f3a6b5ddd8e71cc2b8300e3a259e2d614a6dcecefbf23"
+        },
+        {
+          "os": "macos",
+          "arch": "aarch64",
+          "filename": "TencentKona-11.0.32.b1_jdk_macosx-aarch64_notarized.tar.gz",
+          "checksum": "a290524f0cdfac186dcb8b91d083ecdefc9773c18783e82ad2621895dd79eacd"
+        },
+        {
+          "os": "macos",
+          "arch": "x86_64",
+          "filename": "TencentKona-11.0.32.b1_jdk_macosx-x86_64_notarized.tar.gz",
+          "checksum": "b10801489accceee56f550acd42fc9822c8d0563ddab375524f2b2e31295fac6"
+        },
+        {
+          "os": "windows",
+          "arch": "x86_64",
+          "filename": "TencentKona-11.0.32.b1_jdk_windows-x86_64_signed.zip",
+          "checksum": "aa513d945994cfb237eb05b6c7466a324d85b8d949790b7c0d191543fa0f8aa0"
+        }
+      ]
+    },
+    {
       "version": "11.0.31",
       "jdkVersion": "11.0.31",
-      "latest": true,
+      "latest": false,
       "baseUrl": "https://github.com/Tencent/TencentKona-11/releases/download/kona11.0.31/",
       "files": [
         {
@@ -613,9 +689,47 @@
   ],
   "17": [
     {
+      "version": "17.0.20",
+      "jdkVersion": "17.0.20",
+      "latest": true,
+      "baseUrl": "https://github.com/Tencent/TencentKona-17/releases/download/TencentKona-17.0.20/",
+      "files": [
+        {
+          "os": "linux",
+          "arch": "aarch64",
+          "filename": "TencentKona-17.0.20.b1-jdk_linux-aarch64.tar.gz",
+          "checksum": "ee54c46fb304762357d9604574f2a76f45654ec349b2e3cdb1e6b84cd1dfacdd"
+        },
+        {
+          "os": "linux",
+          "arch": "x86_64",
+          "filename": "TencentKona-17.0.20.b1-jdk_linux-x86_64.tar.gz",
+          "checksum": "d89f412b1cfa62dd31d7c2c83c87de2e9bbb100d8a90b7c23b3f110731912d3a"
+        },
+        {
+          "os": "macos",
+          "arch": "aarch64",
+          "filename": "TencentKona-17.0.20.b1_jdk_macosx-aarch64_notarized.tar.gz",
+          "checksum": "dc474232ea9925fef8682ef584a809a2f7f427038c23af58d01d795a2f2c1308"
+        },
+        {
+          "os": "macos",
+          "arch": "x86_64",
+          "filename": "TencentKona-17.0.20.b1_jdk_macosx-x86_64_notarized.tar.gz",
+          "checksum": "2ab0e6bce3ac3b37b8967231606cbf9dcbeb0181e8718ac7ca6942b59625cc7c"
+        },
+        {
+          "os": "windows",
+          "arch": "x86_64",
+          "filename": "TencentKona-17.0.20.b1_jdk_windows-x86_64_signed.zip",
+          "checksum": "3f321fd358d0b17d523a3c744ebe190c4adac4cc257e8fc35ee35d7ad6c978bf"
+        }
+      ]
+    },
+    {
       "version": "17.0.19",
       "jdkVersion": "17.0.19",
-      "latest": true,
+      "latest": false,
       "baseUrl": "https://github.com/Tencent/TencentKona-17/releases/download/TencentKona-17.0.19/",
       "files": [
         {
@@ -919,9 +1033,47 @@
   ],
   "21": [
     {
+      "version": "21.0.12",
+      "jdkVersion": "21.0.12",
+      "latest": true,
+      "baseUrl": "https://github.com/Tencent/TencentKona-21/releases/download/TencentKona-21.0.12/",
+      "files": [
+        {
+          "os": "linux",
+          "arch": "aarch64",
+          "filename": "TencentKona-21.0.12.b1-jdk_linux-aarch64.tar.gz",
+          "checksum": "7594bf9c6c6aae8826dd9335479ddcc9a2c760ae693e61f1ec65b8c1247f8c76"
+        },
+        {
+          "os": "linux",
+          "arch": "x86_64",
+          "filename": "TencentKona-21.0.12.b1-jdk_linux-x86_64.tar.gz",
+          "checksum": "22ee6933c7110af5814edcdae25c85605cf7dd08f94419b7c6fa9ff7f0065f2e"
+        },
+        {
+          "os": "macos",
+          "arch": "aarch64",
+          "filename": "TencentKona-21.0.12.b1_jdk_macosx-aarch64_notarized.tar.gz",
+          "checksum": "cfbfee68e8236adee8006e8816b1aa98a59d0ae7a2db276ae475a4fa7fbfdf8c"
+        },
+        {
+          "os": "macos",
+          "arch": "x86_64",
+          "filename": "TencentKona-21.0.12.b1_jdk_macosx-x86_64_notarized.tar.gz",
+          "checksum": "4032c58da90fc6aae8dedeb7236003798606ed830fededfe98512c525309763c"
+        },
+        {
+          "os": "windows",
+          "arch": "x86_64",
+          "filename": "TencentKona-21.0.12.b1_jdk_windows-x86_64_signed.zip",
+          "checksum": "8d250967eaa40f66e46965ea7f3ee1c917e765647c649db473361607492592e4"
+        }
+      ]
+    },
+    {
       "version": "21.0.11",
       "jdkVersion": "21.0.11",
-      "latest": true,
+      "latest": false,
       "baseUrl": "https://github.com/Tencent/TencentKona-21/releases/download/TencentKona-21.0.11/",
       "files": [
         {
@@ -1225,9 +1377,47 @@
   ],
   "25": [
     {
+      "version": "25.0.4",
+      "jdkVersion": "25.0.4",
+      "latest": true,
+      "baseUrl": "https://github.com/Tencent/TencentKona-25/releases/download/TencentKona-25.0.4/",
+      "files": [
+        {
+          "os": "linux",
+          "arch": "aarch64",
+          "filename": "TencentKona-25.0.4.b1-jdk_linux-aarch64.tar.gz",
+          "checksum": "7ee99eef9473c6b702f8f3b4e2494f32106b63b08e7264eb87c3e89b575f99e7"
+        },
+        {
+          "os": "linux",
+          "arch": "x86_64",
+          "filename": "TencentKona-25.0.4.b1-jdk_linux-x86_64.tar.gz",
+          "checksum": "cc02e99efb46691b6c59a39ab408dd90add231f90fdd65b4873537eae721e9ba"
+        },
+        {
+          "os": "macos",
+          "arch": "aarch64",
+          "filename": "TencentKona-25.0.4.b1_jdk_macosx-aarch64_notarized.tar.gz",
+          "checksum": "06c4e345b841f51687633991480bb55365d740d27ad87c0554924bced25fbc90"
+        },
+        {
+          "os": "macos",
+          "arch": "x86_64",
+          "filename": "TencentKona-25.0.4.b1_jdk_macosx-x86_64_notarized.tar.gz",
+          "checksum": "8d734ae30ec364c82de97eec8ee0184169d8a430fd9e872904491e6152a23cdc"
+        },
+        {
+          "os": "windows",
+          "arch": "x86_64",
+          "filename": "TencentKona-25.0.4.b1_jdk_windows-x86_64_signed.zip",
+          "checksum": "1df5add486d00c50b41372ca807ee8e16cccd7bbbe5c6dc29ef91cd5c8ce7abd"
+        }
+      ]
+    },
+    {
       "version": "25.0.3",
       "jdkVersion": "25.0.3",
-      "latest": true,
+      "latest": false,
       "baseUrl": "https://github.com/Tencent/TencentKona-25/releases/download/TencentKona-25.0.3/",
       "files": [
         {
